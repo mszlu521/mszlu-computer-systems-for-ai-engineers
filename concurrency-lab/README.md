@@ -1,6 +1,6 @@
 # 并发实验源码对照
 
-课程正文已经给出四种语言的完整实现、测试和运行步骤。这里的文件只用于学完后的代码对照；不需要先下载或打开这个目录来完成教程。
+四种语言的并发实验与测试。文件名对应正文中的实现，供代码对照。
 
 ## 文件
 
@@ -13,7 +13,7 @@
 
 ## 对照后运行测试
 
-进入仓库中的 `content/courses/computer-systems-for-ai-engineers/examples/concurrency-lab/`，只选一条语言轨道。Windows PowerShell 示例：
+在本 README 所在的 `concurrency-lab` 目录运行所选语言对应的命令。Windows PowerShell：
 
 ```powershell
 py -3 -m unittest discover -s python -p "*_test.py" -v
